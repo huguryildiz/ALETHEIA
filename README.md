@@ -206,6 +206,10 @@ examples/                 5 worked examples + portability matrix
 
 ## Citation
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25146648.svg)](https://doi.org/10.5281/zenodo.25146648)
+
+Cite the [13 December 2026 snapshot](https://doi.org/10.5281/zenodo.25146649) to identify this exact archive. The [project DOI](https://doi.org/10.5281/zenodo.25146648) covers all versions.
+
 ```bibtex
 @software{yildiz_aletheia_2026,
   author  = {Yildiz, Huseyin Ugur},
